@@ -1,0 +1,2 @@
+.footer { margin-top: 4rem; background: #f0ece5; border-top: 1px solid #e6e1d9; }
+.footer__inner { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; padding: 1.5rem 0; font-size: 0.9rem; color: #5a5a5a; }

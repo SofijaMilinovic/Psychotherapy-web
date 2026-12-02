@@ -1,1 +1,10 @@
-<p>header works!</p>
+<header class="header">
+  <div class="container header__inner">
+    <a routerLink="/" class="header__logo">Therapist Name</a>
+    <nav class="header__nav">
+      <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Home</a>
+      <a routerLink="/booking" routerLinkActive="active">Book an Appointment</a>
+      <a routerLink="/blog" routerLinkActive="active">Blog</a>
+    </nav>
+  </div>
+</header>
