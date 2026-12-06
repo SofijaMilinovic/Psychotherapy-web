@@ -1,6 +1,11 @@
 <footer class="footer">
   <div class="container footer__inner">
-    <p>&copy; {{ year }} Therapist Name. All rights reserved.</p>
-    <p>info&#64;example.com &middot; +381 00 000 0000</p>
+    <p>&copy; {{ year }} {{info.name}}. All rights reserved.</p>
+    <p>
+        <a [href]="'mailto:' + info.email">{{ info.email }}</a>
+      &middot;
+      <a [href]="phoneHref">{{ info.phone }}</a>
+
+    </p>
   </div>
 </footer>

@@ -4,12 +4,12 @@ export const routes: Routes = [
 
      {
     path: '',
-    title: 'Home',
+    title: 'Početna',
     loadComponent: () => import('./pages/home/home').then(m => m.Home),
   },
   {
-    path: 'booking',
-    title: 'Book an Appointment',
+    path: 'zakazivanje',
+    title: 'Zakazivanje termina',
     loadComponent: () => import('./pages/booking/booking').then(m => m.Booking),
   },
   {
@@ -19,12 +19,12 @@ export const routes: Routes = [
   },
   {
     path: 'blog/:slug',
-    title: 'Article',
+    title: 'Članak',
     loadComponent: () => import('./pages/blog-post/blog-post').then(m => m.BlogPost),
   },
   {
     path: '**',
-    title: 'Page Not Found',
+    title: 'Stranica nije pronađena',
     loadComponent: () => import('./pages/not-found/not-found').then(m => m.NotFound),
   },
 ];
